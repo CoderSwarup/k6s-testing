@@ -1,0 +1,17 @@
+{
+  "name": "k6-load-tests",
+  "version": "1.0.0",
+  "description": "k6 load testing suite with local server and multiple test types",
+  "scripts": {
+    "server": "node src/server.js",
+    "test:smoke": "k6 run test/smoke-test.js",
+    "test:load": "k6 run test/load-test.js",
+    "test:spike": "k6 run test/spike-test.js",
+    "test:stress": "k6 run test/stress-test.js",
+    "test:soak": "k6 run test/soak-test.js",
+    "test:all": "k6 run test/smoke-test.js && k6 run test/load-test.js && k6 run test/spike-test.js && k6 run test/stress-test.js && k6 run test/soak-test.js",
+    "test:dashboard": "K6_WEB_DASHBOARD=true k6 run test/load-test.js"
+  },
+  "keywords": ["k6", "load-testing", "performance"],
+  "license": "MIT"
+}
